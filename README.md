@@ -235,4 +235,3 @@ Las pruebas permiten comprobar el funcionamiento del flujo criptográfico de CIP
 
 La validación de un lote legítimo demuestra la integración de los mecanismos criptográficos. La prueba de repetición evidencia el control de lotes procesados. La modificación del ciphertext permite comprobar que el sistema detecta alteraciones en los archivos.
 
-Estas pruebas se realizan con datos ficticios y en un entorno académico. No representan un sistema bancario de producción.
