@@ -1,10 +1,7 @@
+# CIPHERBANK - Arquitectura criptográfica final
 
 
-\# CIPHERBANK - Arquitectura criptográfica final
-
-
-
-\## 1. Descripción general
+## 1. Descripción general
 
 
 
@@ -16,7 +13,7 @@ El sistema utiliza cifrado simétrico, cifrado asimétrico, funciones hash y fir
 
 
 
-\## 2. Arquitectura del sistema
+## 2. Arquitectura del sistema
 
 
 
