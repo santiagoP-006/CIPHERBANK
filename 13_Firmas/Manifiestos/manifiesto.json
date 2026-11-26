@@ -1,0 +1,13 @@
+
+{
+    "sistema": "CIPHERBANK",
+    "emisor": "Banco_A",
+    "receptor": "Sucursal_B",
+    "lote_id": "LOTE-001",
+    "algoritmo_cifrado": "AES-256-GCM",
+    "algoritmo_proteccion": "RSA-3072-OAEP-SHA256",
+    "algoritmo_firma": "RSA-3072-PSS-SHA256",
+    "archivo": "contenido_cifrado.bin",
+    "hash_archivo": "4E52DA155FF1C9F3A083A2D942C9D3EAC0E70F3803D549ED0F3DCDD83E8D1979",
+    "hash_original": "E613F195DA239CD14DAD46386FD44B88A38EB3E680FB8BB692BAAA2AADD9B3F2"
+}

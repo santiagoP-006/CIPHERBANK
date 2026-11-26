@@ -1,0 +1,4 @@
+id,origen,destino,cuenta_destino,valor,moneda
+ORD001,Banco_A,Cliente_001,123456789,1500000,COP
+ORD002,Banco_A,Cliente_002,987654321,2500000,COP
+ORD003,Banco_A,Cliente_003,456789123,750000,COP

@@ -1,0 +1,9 @@
+{
+    "lote_id": "LOTE-001",
+    "algoritmo_cifrado": "AES-256-GCM",
+    "algoritmo_proteccion_clave": "RSA-3072-OAEP-SHA256",
+    "fecha_utc": "2026-11-19T22:59:20.672757+00:00",
+    "archivo_original": "ordenes_bancarias.csv",
+    "aad": "CIPHERBANK|LOTE-001|AES-256-GCM",
+    "sha256_original": "e613f195da239cd14dad46386fd44b88a38eb3e680fb8bb692baaa2aadd9b3f2"
+}
